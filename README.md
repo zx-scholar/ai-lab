@@ -1,5 +1,7 @@
 # ai-lab
 
+[![ci](https://github.com/zx-scholar/ai-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/zx-scholar/ai-lab/actions/workflows/ci.yml)
+
 一个只做一件事的最小工程：**用一套 OpenAI 兼容客户端，把「调模型」这件事跑通，再往上长 RAG 和 Agent**。
 
 对应 8 周方案的第 1 周。当前实现：多轮流式对话、上下文裁剪、token 与费用统计、单轮问答模式。

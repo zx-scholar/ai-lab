@@ -1,0 +1,5 @@
+{"id":"q1","question":"Vue3 的 ref 和 reactive 在什么场景下会丢响应式？","expected_keywords":["解构","reactive","toRefs"],"must_cite":true}
+{"id":"q2","question":"uniapp 编译到微信小程序时，v-for 里的 key 有什么坑？","expected_keywords":["key","diff","复用"],"must_cite":true}
+{"id":"q3","question":"Pinia 的 store 在小程序分包里能不能共享？","expected_keywords":["分包","实例","main.ts"],"must_cite":true}
+{"id":"q4","question":"前端怎么做接口请求的幂等重试？","expected_keywords":["幂等","重试","指数退避"],"must_cite":false}
+{"id":"q5","question":"Tailwind 和 unocss 在 uniapp 里选哪个？","expected_keywords":["unocss","tailwind","小程序"],"must_cite":false}

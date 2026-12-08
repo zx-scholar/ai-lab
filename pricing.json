@@ -1,0 +1,8 @@
+{
+  "_note": "单位是「元 / 百万 token」，按你所用模型的官方定价页填。没填的模型只统计 token，不折算金额。",
+  "_example": {
+    "prompt": 1.0,
+    "completion": 2.0,
+    "currency": "CNY"
+  }
+}
